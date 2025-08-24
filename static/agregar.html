@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario Repuestos</title>
+   <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Inventario de Repuestos</h1>
+        <!-- Barra de navegación -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="agregar.html">Agregar</a></li>
+                <li><a href="listar.html">Listar</a></li>
+                <li><a href="editar.html">Editar y Borrar</a></li>
+            </ul>
+        </nav>
+        
+        <h2>Agregar Repuesto</h2>
+        <div class="container">
+            <form id="form-repuesto">
+                <label for="id">Codigo:</label>
+                <input type="text" size="6" style="width: 100px" id="id" name="id" required>
+                <div class="form-group">
+                    <label for="marca">Marca *</label>
+                    <select id="marca" style="width: 312px"  required>
+                        <option value="">Seleccionar Marca</option>
+                        <option value="Akt">Akt</option>
+                        <option value="Bajaj">Bajaj</option>
+                        <option value="BMW">BMW</option>
+                        <option value="Honda">Honda</option>
+                        <option value="Kawasaki">Kawasaki</option>
+                        <option value="KTM">KTM</option>
+                        <option value="Suzuki">Suzuki</option>
+                        <option value="TVS">TVS</option>
+                        <option value="Yamaha">Yamaha</option>
+                    </select>
+               
+                    <label for="modelo" style="margin-left: 10px;">Modelo:</label>
+                    <input type="number" style="width: 50px;" id="modelo" min="2000" placeholder="2000" required><br><br>
+                
+             
+                    <label for="nombre">Nombre *</label>
+                    <select id="nombre" style="width: 300px"required>
+                        <option value="">Seleccionar categoría</option>
+                        <option value="Anillos">Anillos</option>
+                        <option value="Arbol de Levas">Arbole de Levas</option>
+                        <option value="Bielas">Bielas</option>
+                        <option value="Cadena">Carburador</option>
+                        <option value="Carburador">Cadena</option>
+                        <option value="CDI">CDI</option>
+                        <option value="Cilindro">Cilindro</option>
+                        <option value="Escape">Otros</option>
+                        <option value="Inyectores">Cilindro</option>
+                        <option value="Piston">Piston</option>
+                        <option value="Silla">Piston</option>
+                        <option value="Valvulas">Valvulas</option>
+                      
+                    </select>
+              
+                
+                    <label for="cantidad" style="margin-left: 9px;">Cantidad:</label>
+                    <input type="number" style="width: 38px;" id="cantidad" min="0" placeholder="0" name="cantidad" required><br><br><br>
+                    <button type="submit">Agregar Repuesto</button>
+                </div>
+                
+            </form>
+        </div>
+
+    <h2>Agregar Repuestos</h2>
+    <h3> -----  Código---------Marca-------------Modelo---------Nombre------Cantidad(und)</h3>
+        <div class="container2">
+            <ul id="lista-inventarios"></ul>
+        </div>
+       
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario Repuestos</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/dashboard.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Inventario de Repuestos</h1>
+        <!-- Barra de navegación -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="{{ url_for('static', path='/agregar.html') }}">Agregar</a></li>
+                <li><a href="{{ url_for('static', path='/listar.html') }}">Listar</a></li>
+                <li><a href="{{ url_for('static', path='/editar.html') }}">Editar y Borrar</a></li>
+    
+            </ul>
+        </nav>
+
+        <h1>Agregar Repuesto</h1>
+        <!-- Main Actions -->
+        <div class="actions-grid">
+            <!-- Agregar Elemento -->
+            <div class="action-card add" onclick="agregarElemento()">
+                <div class="icon-container">+</div>
+                <h3>Agregar</h3>
+                <p>Añadir nuevas partes al inventario</p>
+            </div>
+
+            <!-- Listar Elementos -->
+            <div class="action-card list" onclick="listarElementos()">
+                <div class="icon-container">≡</div>
+                <h3>Listar</h3>
+                <p>Ver todas las partes disponibles</p>
+            </div>
+
+            <!-- Editar Elementos -->
+            <div class="action-card edit" onclick="editarElemento()">
+                <div class="icon-container">✎</div>
+                <h3>Editar</h3>
+                <p>Modificar información de partes</p>
+            </div>
+
+            <!-- Borrar Elementos -->
+            <div class="action-card delete" onclick="borrarElemento()">
+                <div class="icon-container">🗑</div>
+                <h3>Borrar</h3>
+                <p>Eliminar partes del inventario</p>
+            </div>
+        </div>
+    </div>   
+        
+       
+    <script src="/static/script.js"></script>
+</body>
+</html>
